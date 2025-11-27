@@ -1,0 +1,100 @@
+.app-root {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #0f172a 0%, #1e293b 30%, #2563eb 70%, #38bdf8 100%);
+    -fx-font-family: "Inter", "Segoe UI", "Arial";
+}
+
+.title {
+    -fx-font-size: 32px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #ffffff;
+}
+
+.subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #cbd5e1;
+}
+
+.input {
+    -fx-background-radius: 14;
+    -fx-background-color: rgba(255,255,255,0.1);
+    -fx-text-fill: #e2e8f0;
+    -fx-prompt-text-fill: #94a3b8;
+    -fx-border-color: rgba(255,255,255,0.14);
+    -fx-border-radius: 14;
+    -fx-font-size: 14px;
+    -fx-padding: 12 14 12 14;
+}
+
+.primary-btn {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #0f172a;
+    -fx-font-weight: 700;
+    -fx-background-radius: 14;
+    -fx-padding: 12 18 12 18;
+}
+
+.primary-btn:hover {
+    -fx-effect: dropshadow(gaussian, rgba(255,255,255,0.25), 10, 0.2, 0, 2);
+}
+
+.label {
+    -fx-text-fill: #cbd5e1;
+    -fx-font-size: 13px;
+}
+
+.choice {
+    -fx-background-radius: 12;
+    -fx-background-color: rgba(255,255,255,0.08);
+    -fx-border-color: rgba(255,255,255,0.12);
+    -fx-border-radius: 12;
+    -fx-text-fill: #e2e8f0;
+    -fx-padding: 6 10 6 10;
+}
+
+.choice .label {
+    -fx-text-fill: #e2e8f0;
+}
+
+.context-menu {
+    -fx-background-color: rgba(15,23,42,0.95);
+    -fx-text-fill: #e2e8f0;
+    -fx-border-color: rgba(255,255,255,0.08);
+}
+
+.menu-item > .label {
+    -fx-text-fill: #e2e8f0;
+}
+
+.menu-item:focused {
+    -fx-background-color: rgba(59,130,246,0.3);
+}
+
+.card {
+    -fx-background-color: rgba(255,255,255,0.06);
+    -fx-background-radius: 18;
+    -fx-padding: 20;
+    -fx-border-color: rgba(255,255,255,0.12);
+    -fx-border-radius: 18;
+    -fx-effect: dropshadow(gaussian, rgba(15,23,42,0.35), 25, 0.25, 0, 10);
+}
+
+.temp {
+    -fx-font-size: 58px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #ffffff;
+}
+
+.desc {
+    -fx-font-size: 18px;
+    -fx-text-fill: #e2e8f0;
+}
+
+.meta {
+    -fx-font-size: 13px;
+    -fx-text-fill: #cbd5e1;
+}
+
+.error {
+    -fx-font-size: 12px;
+    -fx-text-fill: #fca5a5;
+}

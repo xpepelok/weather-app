@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tagline": "Weatherly",
+    "title": "Погода",
+    "subtitle": "Сервіс для отримання актуального прогнозу погоди на основі OpenWeatherMap"
+  },
+  "controls": {
+    "placeholder": "Введіть місто...",
+    "show": "Показати",
+    "geo": "Моє місце",
+    "language": "Мова",
+    "units": "Одиниці",
+    "lang": {
+      "ru": "Рус",
+      "en": "Eng",
+      "ua": "Укр"
+    },
+    "unitsLabels": {
+      "metric": "°C",
+      "imperial": "°F",
+      "standard": "K"
+    }
+  },
+  "weather": {
+    "feelsLike": "Відчувається як {{value}}",
+    "feelsLikeLabel": "Відчувається",
+    "wind": "Вітер",
+    "humidity": "Вологість",
+    "pressure": "Тиск",
+    "timestamp": "Дані на {{time}}",
+    "unknownCity": "Невідоме місто",
+    "loading": "Оновлюємо дані...",
+    "empty": "Введіть місто або дозвольте доступ до геолокації.",
+    "refresh": "Оновити"
+  },
+  "errors": {
+    "geoNotSupported": "Геолокація не підтримується вашим браузером",
+    "geoDenied": "Не вдалося отримати місцезнаходження",
+    "network": "Помилка мережі",
+    "server500": "Помилка сервера (500). Перевірте назву міста або координати."
+  }
+}

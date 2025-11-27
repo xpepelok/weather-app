@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tagline": "Weatherly",
+    "title": "Weather",
+    "subtitle": "A service for obtaining up-to-date weather forecasts based on OpenWeatherMap"
+  },
+  "controls": {
+    "placeholder": "Enter a city...",
+    "show": "Show",
+    "geo": "My location",
+    "language": "Language",
+    "units": "Units",
+    "lang": {
+      "ru": "Рус",
+      "en": "Eng",
+      "ua": "Укр"
+    },
+    "unitsLabels": {
+      "metric": "°C",
+      "imperial": "°F",
+      "standard": "K"
+    }
+  },
+  "weather": {
+    "feelsLike": "Feels like {{value}}",
+    "feelsLikeLabel": "Feels like",
+    "wind": "Wind",
+    "humidity": "Humidity",
+    "pressure": "Pressure",
+    "timestamp": "Updated at {{time}}",
+    "unknownCity": "Unknown city",
+    "loading": "Updating data...",
+    "empty": "Enter a city or allow geolocation.",
+    "refresh": "Refresh"
+  },
+  "errors": {
+    "geoNotSupported": "Geolocation is not supported by your browser",
+    "geoDenied": "Could not get your location",
+    "network": "Network error",
+    "server500": "Server error (500). Check the city name or coordinates."
+  }
+}

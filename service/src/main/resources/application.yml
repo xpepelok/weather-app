@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: "Weather"
+
+server:
+  port: ${SERVER_PORT:8080}
+
+openweathermap:
+  api:
+    baseUrl: "https://api.openweathermap.org/data/2.5/"
+    token: ${OPEN_WEATHER_MAP_TOKEN}
+    lang: "en"
+    units: "metric"

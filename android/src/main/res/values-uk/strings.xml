@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Погода</string>
+    <string name="weather_screen_title">Погода</string>
+    <string name="default_city">Берлін</string>
+    <string name="label_city">Місто</string>
+    <string name="label_language">Мова</string>
+    <string name="label_units">Одиниці виміру</string>
+    <string name="action_loading">Завантаження…</string>
+    <string name="action_get_weather">Показати погоду</string>
+    <string name="language_english">English</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_ukrainian">Українська</string>
+    <string name="units_standard">Стандартні</string>
+    <string name="units_metric">Метричні</string>
+    <string name="units_imperial">Імперські</string>
+    <string name="weather_feels_like">Відчувається як %1$s</string>
+    <string name="weather_details">Вітер %1$s &#8226; Вологість %2$s &#8226; Тиск %3$s</string>
+</resources>

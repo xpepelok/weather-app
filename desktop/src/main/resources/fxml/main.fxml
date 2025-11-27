@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import java.lang.*?>
+<StackPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+           fx:controller="dev.xpepelok.weather.controller.MainController"
+           styleClass="app-root">
+    <VBox spacing="18">
+        <padding>
+            <Insets top="28" right="28" bottom="28" left="28"/>
+        </padding>
+
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <VBox spacing="4">
+                <Label text="%title" styleClass="title"/>
+                <Label text="%subtitle" styleClass="subtitle"/>
+            </VBox>
+        </HBox>
+
+        <VBox spacing="12">
+            <HBox spacing="8">
+                <TextField fx:id="cityField" promptText="%input.placeholder" HBox.hgrow="ALWAYS" styleClass="input"/>
+                <Button fx:id="fetchButton" text="%button.fetch" onAction="#onFetch" styleClass="primary-btn"/>
+            </HBox>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <HBox spacing="6" alignment="CENTER_LEFT">
+                    <Label text="%lang.label" styleClass="label"/>
+                    <ChoiceBox fx:id="langChoice" styleClass="choice">
+                        <items>
+                            <FXCollections fx:factory="observableArrayList">
+                                <String fx:value="ru"/>
+                                <String fx:value="en"/>
+                                <String fx:value="ua"/>
+                            </FXCollections>
+                        </items>
+                    </ChoiceBox>
+                </HBox>
+                <HBox spacing="6" alignment="CENTER_LEFT">
+                    <Label text="%unit.label" styleClass="label"/>
+                    <ChoiceBox fx:id="unitChoice" styleClass="choice">
+                        <items>
+                            <FXCollections fx:factory="observableArrayList">
+                                <String fx:value="metric"/>
+                                <String fx:value="imperial"/>
+                                <String fx:value="standard"/>
+                            </FXCollections>
+                        </items>
+                    </ChoiceBox>
+                </HBox>
+            </HBox>
+        </VBox>
+
+        <VBox spacing="10" styleClass="card">
+            <Label fx:id="tempLabel" styleClass="temp"/>
+            <Label fx:id="descLabel" styleClass="desc"/>
+            <Label fx:id="metaLabel" styleClass="meta"/>
+            <Label fx:id="errorLabel" styleClass="error"/>
+        </VBox>
+    </VBox>
+</StackPane>

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Weather</string>
+    <string name="weather_screen_title">Weather</string>
+    <string name="default_city">Berlin</string>
+    <string name="label_city">City</string>
+    <string name="label_language">Language</string>
+    <string name="label_units">Units</string>
+    <string name="action_loading">Loading…</string>
+    <string name="action_get_weather">Get weather</string>
+    <string name="language_english">English</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_ukrainian">Українська</string>
+    <string name="units_standard">Standard</string>
+    <string name="units_metric">Metric</string>
+    <string name="units_imperial">Imperial</string>
+    <string name="weather_feels_like">Feels like %1$s</string>
+    <string name="weather_details">Wind %1$s &#8226; Humidity %2$s &#8226; Pressure %3$s</string>
+</resources>
